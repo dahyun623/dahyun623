@@ -1,66 +1,30 @@
-<div>
-  <h1>Hi!😎</h1>
-  <span>I'm a junior developer specializing in Java</span>
-</div>
+# 김다현 (Dahyun Kim)
 
-<div><h1>My Tech Stack📚</h1></div>
+Java와 Spring으로 웹 서비스를 만드는 신입 개발자입니다.
 
-<div> 
-  <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
-  <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"> 
-  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> 
-  <img src="https://img.shields.io/badge/jquery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
-  <img src="https://img.shields.io/badge/bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
-  <br>
-  
-  <img src="https://img.shields.io/badge/oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"> 
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white">
-  <br>
-  <img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
-  <br>
-  
-  <img src="https://img.shields.io/badge/spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"> 
-  <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-  <img src="https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white">
-  <img src="https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101">
-  <br>
+## 프로젝트
 
+**[타문타답](https://github.com/tadarktadark/tamuntadab_pro)** · 2023.07 – 2023.09 · 팀 5명
 
-  <img src="https://img.shields.io/badge/apache tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=white">
-  <br>
-  
-  <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <br>
+학생이 배우고 싶은 주제로 클래스를 열고, 투표로 강사를 정하는 지식공유 사이트입니다.
 
-  <img src="https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white">
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-  <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white">
-  <img src="https://img.shields.io/badge/slack-%234A154B?style=for-the-badge&logo=slack&logoColor=white">
-</div>
-<br>
+- **강사 투표**: 생성, 참여, 재투표, 종료, 결과 그래프까지 전체 구현. 한 표도 못 받은 후보가 결과에서 빠지던 문제를 LEFT JOIN으로 해결
+- **알림**: 알림 테이블과 등록 함수를 만들어 공유. 팀원 2명이 기능 4개에 사용
+- **실시간 채팅**: Spring WebSocket으로 메시지 송수신, 안 읽은 메시지 수 표시
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dahyun623&hide=TeX&layout=compact)
+[내가 올린 커밋 보기](https://github.com/tadarktadark/tamuntadab_pro/commits?author=dahyun623)
 
+## 기술
 
-📫 : dkmellow@naver.com  <br>
-📝 : [Notion](https://s5hy25ni.notion.site/GDJ67-0eaa127c07cc4166bfb4aeefa73e44df)
+- **언어**: Java, SQL, JavaScript
+- **서버 · DB**: Spring MVC, MyBatis, Spring WebSocket, Oracle
+- **화면**: JSP/JSTL, jQuery Ajax, Chart.js
+- **도구**: Git/GitHub, Eclipse, DBeaver, Postman, Confluence, Jira
 
-<!--
-**dahyun623/dahyun623** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 자격
 
-Here are some ideas to get you started:
+정보처리기사 · SQLD · TOEIC 970 · OPIc AL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 연락처
+
+dkmellow@naver.com · [velog.io/@dkmellow](https://velog.io/@dkmellow)
